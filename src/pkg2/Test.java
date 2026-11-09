@@ -4,5 +4,6 @@ public class Test {
     public static void main(String[] args) {
 
         System.out.println("pkg2.Welcome to Java");
+        System.out.println("pkg2.Welcome to Java2");
     }
 }
