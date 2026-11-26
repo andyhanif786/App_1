@@ -6,6 +6,6 @@ public class Test {
         System.out.println("pkg2.Welcome to Java");
         System.out.println("pkg2.Welcome to Java2");
         System.out.println("pkg2.Welcome to Java2 again");
-        System.out.println("pkg2.Welcome to Java2 again and again");
+        System.out.println("pkg2.Welcome to Java2 again and agains");
     }
 }
